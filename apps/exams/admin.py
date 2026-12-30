@@ -1,3 +1,7 @@
 from django.contrib import admin
+from .models import Result
 
-# Register your models here.
+@admin.register(Result)
+class ResultAdmin(admin.ModelAdmin):
+    list_display = ("student", "subject", "examination", "marks_obtained", "maximum_marks")
+    list_filter = ("examination", "subject")
