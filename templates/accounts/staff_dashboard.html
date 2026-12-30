@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Staff Dashboard{% endblock %}
+{% block content %}
+<h3 class="mb-4">Staff / Teacher Dashboard</h3>
+<div class="card shadow-sm p-3">
+    <h5>Assigned Subjects</h5>
+    {% if subjects %}
+    <ul class="list-group list-group-flush mt-2">
+        {% for subject in subjects %}
+        <li class="list-group-item">{{ subject.code }} - {{ subject.name }} ({{ subject.course.name }})</li>
+        {% endfor %}
+    </ul>
+    {% else %}
+    <p class="text-muted mb-0">Abhi koi subject assign nahi hua hai.</p>
+    {% endif %}
+</div>
+{% endblock %}

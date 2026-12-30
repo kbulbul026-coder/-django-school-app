@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}HOD Dashboard{% endblock %}
+{% block content %}
+<h3 class="mb-4">HOD / Admin Dashboard</h3>
+<div class="row g-3">
+    <div class="col-md-3"><div class="card p-3 shadow-sm"><h6>Students</h6><h2>{{ student_count }}</h2></div></div>
+    <div class="col-md-3"><div class="card p-3 shadow-sm"><h6>Staff</h6><h2>{{ staff_count }}</h2></div></div>
+    <div class="col-md-3"><div class="card p-3 shadow-sm"><h6>Courses</h6><h2>{{ course_count }}</h2></div></div>
+    <div class="col-md-3"><div class="card p-3 shadow-sm"><h6>Pending Leaves</h6><h2>{{ pending_leaves }}</h2></div></div>
+</div>
+<div class="mt-4">
+    <a href="/admin/" class="btn btn-outline-primary">Open Django Admin Panel</a>
+</div>
+{% endblock %}
